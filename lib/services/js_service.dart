@@ -149,7 +149,7 @@ class JsService {
           await ensureInitialized();
 
           // 5. Retry
-          return evaluate(method, args, retryCount: retryCount + 1);
+          return await evaluate(method, args, retryCount: retryCount + 1);
         } else {
           logError(
               "CRITICAL: JS Execution returned null. Max retries reached.");

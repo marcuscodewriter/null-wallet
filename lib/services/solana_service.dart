@@ -1350,10 +1350,9 @@ class SolanaService {
 
       final response = await _httpClient.get(Uri.parse(url));
 
-      // If the method doesn't exist or fails, fallback
+      // Non-200 falls through to the catch below, which uses the RPC fallback
       if (response.statusCode != 200) {
-        logError('Helius REST API error: ${response.statusCode}');
-        return getTransactionHistory(address, limit: limit);
+        throw Exception('Helius REST API error: ${response.statusCode}');
       }
 
       final List<dynamic> results = jsonDecode(response.body);
