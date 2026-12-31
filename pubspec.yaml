@@ -1,0 +1,92 @@
+name: null_wallet
+description: NullTrace ZK Powered Privacy Wallet
+publish_to: 'none'
+version: 1.0.7+34
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  provider: ^6.0.5
+  flutter_inappwebview: ^6.1.5
+  intl: ^0.18.1
+  pull_to_refresh: ^2.0.0
+  
+  # Solana & Blockchain
+  solana: ^0.32.0
+  bip39: ^1.0.6
+  ed25519_hd_key: ^2.2.0
+  hex: ^0.2.0
+  
+  # Secure Storage
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.5.4
+  
+  # QR Code
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.1.4
+  
+  # UI & Utilities
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+  url_launcher: ^6.2.5
+  share_plus: ^10.0.0
+  google_fonts: ^6.3.2
+  flutter_animate: ^4.5.2
+  local_auth: ^2.1.6
+  flutter_slidable: ^4.0.3
+  fl_chart: ^1.1.1
+  reown_walletkit: ^1.4.0
+  
+  # Analytics & Database
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.5.18
+  path_provider: ^2.1.2
+  path: ^1.8.3
+  package_info_plus: ^9.0.0
+
+  sqlite3: any
+  convert: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  drift_dev: ^2.14.0
+  build_runner: ^2.4.7
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false # Already correct
+  image_path: "lib/imgs/nulltrace_logo.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "lib/imgs/nulltrace_logo.png"
+
+dependency_overrides:
+  pointycastle: ^3.7.3
+  reown_sign: ^1.1.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - lib/imgs/animated_nobg.gif
+    - lib/imgs/sol.png
+    - lib/imgs/nulltrace_logo.png
+    - lib/imgs/jupiter_logo.png
+    - lib/imgs/sol-incinerator.png
+    - lib/imgs/spinning_cat.png
+    - lib/imgs/pump.png
+    - lib/imgs/bonk.png
+    - lib/imgs/solscan_logo.svg
+    - lib/imgs/solana_logo.svg
+    - lib/imgs/telegram.png
+    - lib/imgs/x.png
+    - lib/imgs/oiia.gif
+    - assets/js/
+
